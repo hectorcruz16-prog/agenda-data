@@ -1,76 +1,17 @@
 {
- "updated": "2026-11-28T18:15:12+00:00",
+ "updated": "2026-11-29T03:03:23+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 25,
+   "count": 24,
    "http": 200,
-   "bytes": 12252,
+   "bytes": 11298,
    "schedule": true,
-   "cards": 25,
-   "at": "2026-11-28T18:15:12+00:00"
+   "cards": 24,
+   "at": "2026-11-29T03:03:23+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-11-27T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Andy Cruz vs. Artur Subkhankulov",
-   "where": "Ufa, Russia",
-   "channels": [],
-   "channels_latam": [],
-   "weight": "ligero",
-   "belts": [
-    "IBF"
-   ],
-   "titleFight": true,
-   "importance": 69,
-   "card": [
-    {
-     "fight": "Andy Cruz vs. Artur Subkhankulov",
-     "title": true,
-     "rounds": 12,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Aznaur Kalsynov vs. David Santisima",
-     "title": false,
-     "rounds": 10,
-     "weight": ""
-    },
-    {
-     "fight": "Vadim Musaev vs. Nurtas Azhbenov",
-     "title": false,
-     "rounds": 10,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Mikhail Grigoryan vs. TBA",
-     "title": false,
-     "rounds": 10,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Danis Gabdrafikov vs. Brad Morgan",
-     "title": false,
-     "rounds": 8,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Azalia Amineva vs. Nozipho Bell",
-     "title": false,
-     "rounds": 8,
-     "weight": "femenino superligero"
-    },
-    {
-     "fight": "Rasul Magomedov vs. Arnaldo Vega",
-     "title": false,
-     "rounds": 6,
-     "weight": "superligero"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-11-28T00:00:00-04:00",
    "timeValid": false,
@@ -648,6 +589,12 @@
      "title": true,
      "rounds": 12,
      "weight": "wélter"
+    },
+    {
+     "fight": "Jesus Ramos Jr. vs. Francis Hogan",
+     "title": false,
+     "rounds": 12,
+     "weight": "mediano"
     },
     {
      "fight": "Brian Norman Jr. vs. Abel Ramos",
