@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:42:20+00:00",
+ "updated": "2026-11-30T03:27:21+00:00",
  "sources": {
   "espn": {
    "ok": true,
@@ -8,35 +8,10 @@
    "bytes": 10667,
    "schedule": true,
    "cards": 23,
-   "at": "2026-11-29T18:42:20+00:00"
+   "at": "2026-11-30T03:27:21+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-11-28T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Agit Kabayel vs. Nelson Hysa",
-   "where": "Dusseldorf, Germany",
-   "channels": [
-    "DAZN"
-   ],
-   "channels_latam": [],
-   "weight": "pesado",
-   "belts": [
-    "WBC"
-   ],
-   "titleFight": true,
-   "importance": 69,
-   "card": [
-    {
-     "fight": "Agit Kabayel vs. Nelson Hysa",
-     "title": true,
-     "rounds": 12,
-     "weight": "pesado"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-11-29T00:00:00-04:00",
    "timeValid": false,
