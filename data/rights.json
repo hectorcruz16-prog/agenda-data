@@ -1,24 +1,23 @@
 {
- "updated": "2026-11-23T21:39:14+00:00",
+ "updated": "2026-11-30T22:52:54+00:00",
  "status": {
   "esp.1": {
    "ok": true,
-   "countries": 60,
+   "countries": 96,
    "skipped": 0
   },
   "eng.1": {
-   "ok": true,
-   "countries": 85,
-   "skipped": 3
+   "ok": false,
+   "error": "solo 10 países (antes 85): se queda lo de antes"
   },
   "uefa.champions": {
    "ok": true,
-   "countries": 62,
-   "skipped": 35
+   "countries": 63,
+   "skipped": 1
   },
   "ita.1": {
    "ok": true,
-   "countries": 79,
+   "countries": 67,
    "skipped": 0
   },
   "ger.1": {
@@ -29,16 +28,17 @@
   "fra.1": {
    "ok": true,
    "countries": 76,
-   "skipped": 2
+   "skipped": 0
   },
   "mex.1": {
-   "ok": false,
-   "error": "solo 0 países (antes 5): se queda lo de antes"
+   "ok": true,
+   "countries": 13,
+   "skipped": 0
   },
   "usa.1": {
    "ok": true,
    "countries": 4,
-   "skipped": 1
+   "skipped": 0
   },
   "conmebol.libertadores": {
    "ok": true,
@@ -48,7 +48,7 @@
   "f1": {
    "ok": true,
    "countries": 74,
-   "skipped": 1
+   "skipped": 4
   },
   "mlb": {
    "ok": true,
@@ -79,17 +79,21 @@
    "name": "LaLiga",
    "source": "https://en.wikipedia.org/wiki/List_of_La_Liga_broadcasters",
    "sections": null,
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AF": [
      "AF Sports",
      "Meraj Sports"
     ],
     "AL": [
-     "SuperSport"
+     "SuperSport",
+     "Digitalb"
     ],
     "AM": [
      "Fast Sports"
+    ],
+    "AO": [
+     "ZAP"
     ],
     "AR": [
      "ESPN",
@@ -148,13 +152,18 @@
     "CASIA": [
      "Setanta Sports"
     ],
+    "CH": [
+     "DAZN"
+    ],
     "CL": [
      "ESPN",
      "DSports"
     ],
     "CN": [
      "Migu",
-     "CCTV"
+     "CCTV",
+     "MIGU",
+     "CMG"
     ],
     "CO": [
      "ESPN",
@@ -169,6 +178,9 @@
     "CZ": [
      "Nova Sport"
     ],
+    "DE": [
+     "DAZN"
+    ],
     "DK": [
      "Disney+"
     ],
@@ -179,10 +191,32 @@
      "ESPN",
      "DSports"
     ],
+    "EE": [
+     "Setanta Sports",
+     "Go3 Sport"
+    ],
     "ES": [
      "Movistar",
      "DAZN",
      "GOL Televisión"
+    ],
+    "FI": [
+     "Disney+"
+    ],
+    "FR": [
+     "Disney+",
+     "DAZN"
+    ],
+    "GB": [
+     "Premier Sports",
+     "Disney+"
+    ],
+    "GE": [
+     "Silk Sport",
+     "Setanta Sports"
+    ],
+    "GR": [
+     "Magenta Sport"
     ],
     "HK": [
      "Now Sports"
@@ -193,16 +227,34 @@
     "HT": [
      "Canal+"
     ],
+    "HU": [
+     "Spíler TV"
+    ],
     "ID": [
      "beIN Sports"
     ],
+    "IE": [
+     "Premier Sports",
+     "Disney+"
+    ],
     "IN": [
      "FanCode"
+    ],
+    "IQ": [
+     "1001",
+     "1001 platform"
     ],
     "IR": [
      "IRIB Varzesh",
      "Gem Sport",
      "Persiana Sports"
+    ],
+    "IS": [
+     "Disney+"
+    ],
+    "IT": [
+     "DAZN",
+     "Mediaset"
     ],
     "JP": [
      "DAZN",
@@ -220,10 +272,34 @@
     "LK": [
      "Begin"
     ],
+    "LT": [
+     "Setanta Sports",
+     "Go3 Sport"
+    ],
+    "LU": [
+     "DAZN"
+    ],
+    "LV": [
+     "Setanta Sports",
+     "Go3 Sport"
+    ],
+    "ME": [
+     "Arena Sport"
+    ],
+    "MENA": [
+     "beIN Sports",
+     "beIN"
+    ],
+    "MK": [
+     "Arena Sport"
+    ],
     "MO": [
      "TDM",
      "Macau Cable TV",
      "M Plus"
+    ],
+    "MT": [
+     "Total Sports Network"
     ],
     "MX": [
      "Sky Sports",
@@ -231,6 +307,13 @@
     ],
     "MY": [
      "beIN Sports"
+    ],
+    "NL": [
+     "Ziggo Sport"
+    ],
+    "NO": [
+     "TV 2 Sport",
+     "Viaplay"
     ],
     "NP": [
      "DGO"
@@ -255,21 +338,58 @@
     "PK": [
      "Begin"
     ],
+    "PL": [
+     "Canal+"
+    ],
     "PR": [
      "ESPN"
+    ],
+    "PS": [
+     "ONE"
+    ],
+    "PT": [
+     "DAZN"
     ],
     "PY": [
      "ESPN"
     ],
+    "RO": [
+     "Digi Sport",
+     "Prima Sport"
+    ],
+    "RS": [
+     "Arena Sport"
+    ],
+    "RU": [
+     "Match TV"
+    ],
+    "SE": [
+     "Disney+"
+    ],
     "SG": [
      "beIN Sports"
+    ],
+    "SI": [
+     "Sport Klub"
+    ],
+    "SK": [
+     "Nova Sport"
+    ],
+    "SM": [
+     "DAZN"
     ],
     "TH": [
      "beIN Sports",
      "PPTV"
     ],
+    "TR": [
+     "S Sport"
+    ],
     "TW": [
      "DAZN"
+    ],
+    "UA": [
+     "MEGOGO"
     ],
     "US": [
      "ESPN"
@@ -287,7 +407,10 @@
     ],
     "VN": [
      "SCTV",
-     "On Sports"
+     "VTVcab"
+    ],
+    "XK": [
+     "Sport"
     ]
    }
   },
@@ -567,7 +690,7 @@
    "name": "Serie A",
    "source": "https://en.wikipedia.org/wiki/List_of_Serie_A_broadcasters",
    "sections": null,
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AD": [
      "DAZN"
@@ -605,9 +728,6 @@
     "BG": [
      "Max Sport"
     ],
-    "BH": [
-     "STC TV"
-    ],
     "BR": [
      "ESPN",
      "SportyNet",
@@ -623,10 +743,6 @@
     ],
     "CARIB": [
      "ESPN"
-    ],
-    "CH": [
-     "DAZN",
-     "Sky Sport"
     ],
     "CN": [
      "Migu"
@@ -647,19 +763,11 @@
      "Setanta Sports",
      "Go3 Sport"
     ],
-    "ES": [
-     "DAZN"
-    ],
     "FI": [
      "MTV Urheilu"
     ],
     "FR": [
      "DAZN"
-    ],
-    "GB": [
-     "TNT Sports",
-     "DAZN",
-     "BBC Alba / BBC iPlayer"
     ],
     "GE": [
      "Silk Sport",
@@ -688,14 +796,8 @@
      "TNT Sports",
      "DAZN"
     ],
-    "IL": [
-     "ONE"
-    ],
     "IN": [
      "Unite8 Sports"
-    ],
-    "IQ": [
-     "Alrabiaa TV"
     ],
     "IR": [
      "Gem Sport",
@@ -712,9 +814,6 @@
     ],
     "KR": [
      "SPOTV"
-    ],
-    "KW": [
-     "STC TV"
     ],
     "KZ": [
      "Q Sport"
@@ -735,10 +834,6 @@
     ],
     "ME": [
      "Arena Sport"
-    ],
-    "MENA": [
-     "StarzPlay",
-     "Shasha Sports"
     ],
     "MK": [
      "Arena Sport"
@@ -788,12 +883,6 @@
     "RU": [
      "Match TV"
     ],
-    "SA": [
-     "STC TV"
-    ],
-    "SE": [
-     "TV4"
-    ],
     "SI": [
      "Arena Sport"
     ],
@@ -807,14 +896,8 @@
     "TH": [
      "TrueVisions"
     ],
-    "TR": [
-     "S Sport"
-    ],
     "TW": [
      "ELTA"
-    ],
-    "UA": [
-     "MEGOGO"
     ],
     "US": [
      "Paramount+",
@@ -834,7 +917,7 @@
    "sections": [
     "Media coverage"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AFR": [
      "StarTimes"
@@ -855,9 +938,9 @@
      "Sky Sports",
      "BBC",
      "Amazon Prime Video",
-     "Bundesliga",
      "Jamie Vardy's Having a Party",
-     "Mark Goldbridge"
+     "That's Football",
+     "The Overlap"
     ],
     "ID": [
      "MNC Group"
@@ -866,9 +949,9 @@
      "Sky Sports",
      "BBC",
      "Amazon Prime Video",
-     "Bundesliga",
      "Jamie Vardy's Having a Party",
-     "Mark Goldbridge"
+     "That's Football",
+     "The Overlap"
     ],
     "MENA": [
      "Shahid",
@@ -900,13 +983,12 @@
     "Media coverage",
     "International broadcasters"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AD": [
      "DAZN"
     ],
     "AFR": [
-     "Ligue 1+",
      "Canal+ Afrique"
     ],
     "AL": [
@@ -953,9 +1035,6 @@
     ],
     "CAMER": [
      "ESPN"
-    ],
-    "CASIA": [
-     "Setanta Sports"
     ],
     "CH": [
      "DAZN",
@@ -1136,6 +1215,9 @@
     "VN": [
      "ON Sports"
     ],
+    "WW": [
+     "Ligue 1+"
+    ],
     "XK": [
      "Sport"
     ]
@@ -1148,20 +1230,34 @@
     "Media coverage",
     "Broadcast rights"
    ],
-   "checked": "2026-11-16T19:50:12+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
-    "CAMER": [
-     "Fox Sports",
-     "Sky Sports",
-     "TUDN"
+    "AR": [
+     "ESPN"
+    ],
+    "BO": [
+     "ESPN"
+    ],
+    "BR": [
+     "ESPN",
+     "SportyNet"
     ],
     "CL": [
      "TVN"
     ],
-    "LATAM": [
-     "Fox Sports",
-     "Sky Sports",
+    "CR": [
+     "Azteca Deportes",
+     "Claro Sports",
+     "ESPN",
      "TUDN"
+    ],
+    "DO": [
+     "Claro Sports",
+     "ESPN",
+     "TUDN"
+    ],
+    "EC": [
+     "ESPN"
     ],
     "MX": [
      "Televisa",
@@ -1170,6 +1266,26 @@
      "Claro Sports",
      "Fox Sports",
      "ESPN"
+    ],
+    "NI": [
+     "Claro Sports",
+     "ESPN",
+     "TUDN"
+    ],
+    "PA": [
+     "Azteca Deportes",
+     "Claro Sports",
+     "ESPN",
+     "TUDN"
+    ],
+    "PY": [
+     "ESPN"
+    ],
+    "SV": [
+     "Azteca Deportes",
+     "Claro Sports",
+     "ESPN",
+     "TUDN"
     ],
     "US": [
      "ESPN Deportes",
@@ -1185,27 +1301,27 @@
    "name": "MLS",
    "source": "https://en.wikipedia.org/wiki/List_of_current_Major_League_Soccer_broadcasters",
    "sections": null,
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "CA": [
-     "Apple TV",
      "TSN",
      "TSN2",
      "RDS",
      "RDS2",
-     "RDS Info"
+     "RDS Info",
+     "Apple TV"
     ],
     "MX": [
-     "Apple TV",
      "Canal 5",
      "Nueve",
      "TUDN",
-     "Imagen Televisión"
+     "Imagen Televisión",
+     "Apple TV"
     ],
     "US": [
-     "Apple TV",
      "Fox",
-     "FS1"
+     "FS1",
+     "Apple TV"
     ],
     "WW": [
      "Apple TV"
@@ -1219,7 +1335,7 @@
     "Media coverage",
     "Broadcasting rights"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AR": [
      "ESPN",
@@ -1244,7 +1360,7 @@
    "name": "Fórmula 1",
    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_broadcasters",
    "sections": null,
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AD": [
      "DAZN"
@@ -1254,15 +1370,18 @@
      "DStv Stream"
     ],
     "AL": [
-     "SuperSport",
-     "SuperSport Albania"
+     "SuperSport"
     ],
     "AM": [
      "Fast Sports"
     ],
     "AR": [
      "Fox Sports",
+     "ESPN",
      "Disney+"
+    ],
+    "ASIA": [
+     "BeIN Sports Connect"
     ],
     "AT": [
      "ORF",
@@ -1271,7 +1390,7 @@
     "AU": [
      "Network 10",
      "Foxtel",
-     "Kayo Sports"
+     "Kayo SPORTS"
     ],
     "AZ": [
      "Idman Azerbaijan TV"
@@ -1319,8 +1438,7 @@
     ],
     "DE": [
      "RTL Television",
-     "Sky Go",
-     "Sky Sport"
+     "Sky Go"
     ],
     "DK": [
      "TV3+",
@@ -1342,14 +1460,14 @@
      "MyCanal"
     ],
     "GB": [
-     "Channel 4"
+     "Channel 4",
+     "BBC Sounds"
     ],
     "GE": [
      "Setanta Sports"
     ],
     "GR": [
-     "ANT1",
-     "ΑΝΤ1+"
+     "ANT1"
     ],
     "HK": [
      "beIN Sports"
@@ -1366,7 +1484,7 @@
      "beIN Sports"
     ],
     "IE": [
-     "Channel 4 UK"
+     "Channel 4"
     ],
     "IL": [
      "Sport 5"
@@ -1381,8 +1499,7 @@
     "IT": [
      "Sky Sport F1",
      "TV8",
-     "Sky Go",
-     "Sky Sport"
+     "Sky Go"
     ],
     "JP": [
      "Fuji TV",
@@ -1400,8 +1517,7 @@
     ],
     "LATAM": [
      "ESPN",
-     "Disney+",
-     "Fox Sports"
+     "Disney+"
     ],
     "LT": [
      "Viaplay"
@@ -1446,8 +1562,7 @@
     ],
     "NZ": [
      "Sky Sport",
-     "Sky Go",
-     "Sky New Zealand"
+     "Sky Go"
     ],
     "PH": [
      "beIN Sports"
@@ -1464,9 +1579,6 @@
     ],
     "RS": [
      "Arena Sport"
-    ],
-    "RU": [
-     "Setanta Sports Eurasia"
     ],
     "SE": [
      "V Sport",
@@ -1497,22 +1609,23 @@
      "Videoland"
     ],
     "UA": [
+     "Setanta Sports",
      "Setanta Sports Eurasia"
     ],
     "US": [
      "Apple TV",
-     "NBC",
-     "Apple"
+     "NBC Sports",
+     "F1 TV"
     ],
     "VN": [
      "TV360",
      "Viettel Telecom"
     ],
+    "WW": [
+     "F1 TV"
+    ],
     "XK": [
      "Sport"
-    ],
-    "ZA": [
-     "SuperSport South Africa"
     ]
    }
   },
@@ -1524,26 +1637,26 @@
     "Canada",
     "United Kingdom"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "CA": [
      "Sportsnet",
-     "Sportsnet One",
      "RDS",
      "TVA Sports",
+     "Sportsnet One",
      "Apple TV+"
     ],
     "GB": [
-     "TNT Sports",
-     "BBC"
+     "BBC",
+     "TNT Sports"
     ],
     "US": [
      "ABC",
      "NBC",
      "UniMás",
      "Fox",
-     "Fox Sports 1",
-     "TBS"
+     "ESPN",
+     "Fox Sports 1"
     ]
    }
   },
@@ -1555,7 +1668,7 @@
     "United States",
     "International"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AU": [
      "Fox Sports"
@@ -1570,10 +1683,10 @@
     "CA": [
      "Sportsnet",
      "Sportsnet+",
-     "Amazon Prime Video",
      "Prime Video",
      "TVA Sports",
-     "TSN"
+     "TSN",
+     "RDS"
     ],
     "CAMER": [
      "SKY México"
@@ -1647,10 +1760,10 @@
     "US": [
      "ESPN",
      "ABC",
-     "ESPN+",
-     "Hulu",
      "TNT",
-     "TBS"
+     "TBS",
+     "Hulu",
+     "ESPN+"
     ]
    }
   },
@@ -1661,7 +1774,7 @@
     "Television",
     "International broadcasters"
    ],
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AE": [
      "Abu Dhabi Media"
@@ -1719,8 +1832,7 @@
      "Fox Premium"
     ],
     "PH": [
-     "Disney+ Philippines",
-     "ESPN"
+     "Disney+ Philippines"
     ],
     "PL": [
      "Polsat Sport"
@@ -1745,7 +1857,7 @@
    "name": "UEFA Champions League",
    "source": "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_broadcasters",
    "sections": null,
-   "checked": "2026-11-23T21:39:14+00:00",
+   "checked": "2026-11-30T22:52:54+00:00",
    "countries": {
     "AFR": [
      "Canal Plus"
@@ -1801,7 +1913,8 @@
      "Amazon"
     ],
     "DK": [
-     "Viaplay"
+     "Viaplay",
+     "Disney+"
     ],
     "DO": [
      "Antena 7"
@@ -1815,6 +1928,9 @@
     "FI": [
      "MTV",
      "Viaplay"
+    ],
+    "FR": [
+     "RTL"
     ],
     "GB": [
      "Amazon"
@@ -1835,7 +1951,7 @@
      "DAZN"
     ],
     "IN": [
-     "Sony Pictures Networks"
+     "Sony"
     ],
     "IS": [
      "Viaplay"
@@ -1851,7 +1967,6 @@
     ],
     "KR": [
      "SPOTV",
-     "Eclat",
      "Coupang"
     ],
     "LA": [
@@ -1897,6 +2012,9 @@
     "NZ": [
      "DAZN"
     ],
+    "PAC": [
+     "Digicel"
+    ],
     "PH": [
      "beIN Sports"
     ],
@@ -1911,13 +2029,11 @@
      "Okko"
     ],
     "SE": [
-     "Viaplay"
+     "Viaplay",
+     "Disney+"
     ],
     "SG": [
      "beIN Sports"
-    ],
-    "SI": [
-     "Sport Klub"
     ],
     "SK": [
      "Nova Sport"
