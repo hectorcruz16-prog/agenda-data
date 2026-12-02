@@ -1,64 +1,17 @@
 {
- "updated": "2026-11-30T23:25:46+00:00",
+ "updated": "2026-12-02T08:00:18+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 23,
    "http": 200,
-   "bytes": 10700,
+   "bytes": 11128,
    "schedule": true,
    "cards": 23,
-   "at": "2026-11-30T23:25:46+00:00"
+   "at": "2026-12-02T08:00:18+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-11-29T00:00:00-04:00",
-   "timeValid": false,
-   "title": "David Jimenez vs. Seigo Yuri Akui",
-   "where": "Tokyo",
-   "channels": [],
-   "channels_latam": [],
-   "weight": "supermosca",
-   "belts": [
-    "WBA"
-   ],
-   "titleFight": true,
-   "importance": 81,
-   "card": [
-    {
-     "fight": "David Jimenez vs. Seigo Yuri Akui",
-     "title": true,
-     "rounds": 12,
-     "weight": "supermosca"
-    },
-    {
-     "fight": "Riku Masuda vs. Seiya Tsutsumi",
-     "title": true,
-     "rounds": 12,
-     "weight": "gallo"
-    },
-    {
-     "fight": "Kenshiro Teraji vs. Jassiel Ramon Amador Gamez",
-     "title": true,
-     "rounds": 12,
-     "weight": "supermosca"
-    },
-    {
-     "fight": "Diego Aviles vs. April Jay Abne",
-     "title": false,
-     "rounds": 6,
-     "weight": "minimosca"
-    },
-    {
-     "fight": "Masahide Hiraoka vs. Takeru Higuchi",
-     "title": false,
-     "rounds": 4,
-     "weight": "ligero"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-12-04T00:00:00-04:00",
    "timeValid": false,
@@ -429,7 +382,9 @@
    "timeValid": false,
    "title": "Dmitry Bivol vs. Callum Smith",
    "where": "Yekaterinburg, Russia",
-   "channels": [],
+   "channels": [
+    "DAZN"
+   ],
    "channels_latam": [],
    "weight": "semipesado",
    "belts": [
@@ -445,6 +400,42 @@
      "title": true,
      "rounds": 12,
      "weight": "semipesado"
+    },
+    {
+     "fight": "Albert Ramirez vs. Sharabutdin Ataev",
+     "title": false,
+     "rounds": 12,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Vadim Tukov vs. Lucas Bastida",
+     "title": false,
+     "rounds": 10,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Bakhram Murtazaliev vs. Johan Gonzalez",
+     "title": false,
+     "rounds": 10,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Denis Savitsky vs. Keivan Safari",
+     "title": false,
+     "rounds": 8,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Almaz Orozbekov vs. TBA",
+     "title": false,
+     "rounds": 6,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Ruslan Nikitin vs. Dmitry Gulevsky",
+     "title": false,
+     "rounds": 4,
+     "weight": "ligero"
     }
    ],
    "source": "ESPN"
