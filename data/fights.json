@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02T08:00:18+00:00",
+ "updated": "2026-12-03T12:38:00+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 23,
    "http": 200,
-   "bytes": 11128,
+   "bytes": 11412,
    "schedule": true,
    "cards": 23,
-   "at": "2026-12-02T08:00:18+00:00"
+   "at": "2026-12-03T12:38:00+00:00"
   }
  },
  "fights": [
@@ -567,6 +567,30 @@
      "title": false,
      "rounds": 10,
      "weight": "wélter"
+    },
+    {
+     "fight": "Delante Johnson vs. Julio Luna Avila",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Benjamin Johnson vs. Juan Aranda",
+     "title": false,
+     "rounds": 8,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Jordan Roach vs. Guillermo Gutierrez",
+     "title": false,
+     "rounds": 8,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "Julius Ballo vs. Luis Hernandez",
+     "title": false,
+     "rounds": 8,
+     "weight": "pluma"
     }
    ],
    "source": "ESPN"
