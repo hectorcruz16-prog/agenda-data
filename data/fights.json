@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T12:38:00+00:00",
+ "updated": "2026-12-04T11:03:33+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 23,
    "http": 200,
-   "bytes": 11412,
+   "bytes": 12647,
    "schedule": true,
    "cards": 23,
-   "at": "2026-12-03T12:38:00+00:00"
+   "at": "2026-12-04T11:03:33+00:00"
   }
  },
  "fights": [
@@ -33,12 +33,6 @@
      "weight": "superligero"
     },
     {
-     "fight": "Frazer Clarke vs. TBA",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
      "fight": "Francesca Hennessy vs. Johanna Wonyou",
      "title": false,
      "rounds": 10,
@@ -49,6 +43,36 @@
      "title": false,
      "rounds": 10,
      "weight": "wélter"
+    },
+    {
+     "fight": "Frazer Clarke vs. Dan Garber",
+     "title": false,
+     "rounds": 10,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Abdul Khan vs. Ryan Griffiths",
+     "title": false,
+     "rounds": 6,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Ergal Elezaj vs. Vaclav Pejsar",
+     "title": false,
+     "rounds": 6,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Mohammad Bilal Ali vs. James Atkins",
+     "title": false,
+     "rounds": 6,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Jordan Flynn vs. Erick Omar Lopez",
+     "title": false,
+     "rounds": 6,
+     "weight": "superpluma"
     },
     {
      "fight": "Hassan Azim vs. Ruben Torres",
@@ -192,6 +216,36 @@
      "title": false,
      "rounds": 12,
      "weight": "pluma"
+    },
+    {
+     "fight": "Eric Priest vs. Eronim Aradoaie",
+     "title": false,
+     "rounds": 8,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Julio Ocampo Hernandez vs. Efrain Cruz",
+     "title": false,
+     "rounds": 6,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Naomy Valle vs. Ashley Roxana Felix Guadarrama",
+     "title": false,
+     "rounds": 6,
+     "weight": "femenino minimosca"
+    },
+    {
+     "fight": "Brayan Gonzalez vs. Victor Torres",
+     "title": false,
+     "rounds": 4,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Aldo Blancas vs. Ralie Gulley",
+     "title": false,
+     "rounds": 4,
+     "weight": "superligero"
     }
    ],
    "source": "ESPN"
@@ -253,6 +307,54 @@
      "title": false,
      "rounds": 10,
      "weight": "wélter"
+    },
+    {
+     "fight": "Tiah Mai Ayton vs. Tori-Ellis Willetts",
+     "title": false,
+     "rounds": 10,
+     "weight": "femenino pluma"
+    },
+    {
+     "fight": "William Crolla vs. Billy Stanbury",
+     "title": false,
+     "rounds": 10,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Galal Yafai vs. Eduardo Ajito",
+     "title": false,
+     "rounds": 10,
+     "weight": "mosca"
+    },
+    {
+     "fight": "Pat McCormack vs. TBA",
+     "title": false,
+     "rounds": 8,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Connor Mitchell vs. Fernando Morillo",
+     "title": false,
+     "rounds": 6,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Harley Burrows vs. Giulio Fiorillo",
+     "title": false,
+     "rounds": 6,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Adam Maca vs. Alejandro Morales Chazaro",
+     "title": false,
+     "rounds": 6,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Louie Ward vs. James Francis",
+     "title": false,
+     "rounds": 6,
+     "weight": "superpluma"
     }
    ],
    "source": "ESPN"
