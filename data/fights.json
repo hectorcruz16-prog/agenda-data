@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-04T11:03:33+00:00",
+ "updated": "2026-12-05T03:39:06+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 23,
+   "count": 21,
    "http": 200,
-   "bytes": 12647,
+   "bytes": 11226,
    "schedule": true,
-   "cards": 23,
-   "at": "2026-12-04T11:03:33+00:00"
+   "cards": 21,
+   "at": "2026-12-05T03:39:06+00:00"
   }
  },
  "fights": [
@@ -780,7 +780,10 @@
    "timeValid": false,
    "title": "Jake Paul vs. Cedric Doumbe",
    "where": "Dubai, United Arab Emirates",
-   "channels": [],
+   "channels": [
+    "Prime Video",
+    "DAZN"
+   ],
    "channels_latam": [],
    "weight": "crucero",
    "belts": [],
