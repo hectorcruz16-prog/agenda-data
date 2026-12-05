@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T03:39:06+00:00",
+ "updated": "2026-12-05T18:47:43+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 21,
    "http": 200,
-   "bytes": 11226,
+   "bytes": 11781,
    "schedule": true,
    "cards": 21,
-   "at": "2026-12-05T03:39:06+00:00"
+   "at": "2026-12-05T18:47:43+00:00"
   }
  },
  "fights": [
@@ -284,6 +284,48 @@
      "title": false,
      "rounds": 10,
      "weight": "femenino supergallo"
+    },
+    {
+     "fight": "Curmel Moton vs. Andres Reyes",
+     "title": false,
+     "rounds": 10,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Olajuwon Acosta vs. Andres Oswaldo Olivas Alvarez",
+     "title": false,
+     "rounds": 10,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "William Adrian Ortiz Rivera vs. Jaime Alonso Cordoba",
+     "title": false,
+     "rounds": 8,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Yandiel Lozano vs. Ellison J. Rivera-Gonzalez",
+     "title": false,
+     "rounds": 6,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Caleb Tirado vs. Angel Munoz",
+     "title": false,
+     "rounds": 6,
+     "weight": "gallo"
+    },
+    {
+     "fight": "Manuel E. Febus-Matos vs. Andres Caraballo",
+     "title": false,
+     "rounds": 6,
+     "weight": "superpluma"
+    },
+    {
+     "fight": "Juliam Gabriel Ortiz Rivera vs. Julio Perez",
+     "title": false,
+     "rounds": 4,
+     "weight": "ligero"
     }
    ],
    "source": "ESPN"
