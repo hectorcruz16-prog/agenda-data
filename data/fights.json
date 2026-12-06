@@ -1,161 +1,17 @@
 {
- "updated": "2026-12-05T18:47:43+00:00",
+ "updated": "2026-12-06T03:15:25+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 21,
+   "count": 20,
    "http": 200,
-   "bytes": 11781,
+   "bytes": 11092,
    "schedule": true,
-   "cards": 21,
-   "at": "2026-12-05T18:47:43+00:00"
+   "cards": 20,
+   "at": "2026-12-06T03:15:25+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-12-04T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Adam Azim vs. Gabriel Gollaz Valenzuela",
-   "where": "London",
-   "channels": [
-    "DAZN"
-   ],
-   "channels_latam": [],
-   "weight": "superligero",
-   "belts": [],
-   "titleFight": false,
-   "importance": 45,
-   "card": [
-    {
-     "fight": "Adam Azim vs. Gabriel Gollaz Valenzuela",
-     "title": false,
-     "rounds": 12,
-     "weight": "superligero"
-    },
-    {
-     "fight": "Francesca Hennessy vs. Johanna Wonyou",
-     "title": false,
-     "rounds": 10,
-     "weight": "femenino gallo"
-    },
-    {
-     "fight": "Elliot Whale vs. Bobby Faulkner",
-     "title": false,
-     "rounds": 10,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Frazer Clarke vs. Dan Garber",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Abdul Khan vs. Ryan Griffiths",
-     "title": false,
-     "rounds": 6,
-     "weight": "pluma"
-    },
-    {
-     "fight": "Ergal Elezaj vs. Vaclav Pejsar",
-     "title": false,
-     "rounds": 6,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Mohammad Bilal Ali vs. James Atkins",
-     "title": false,
-     "rounds": 6,
-     "weight": "superligero"
-    },
-    {
-     "fight": "Jordan Flynn vs. Erick Omar Lopez",
-     "title": false,
-     "rounds": 6,
-     "weight": "superpluma"
-    },
-    {
-     "fight": "Hassan Azim vs. Ruben Torres",
-     "title": false,
-     "rounds": 6,
-     "weight": "superwélter"
-    }
-   ],
-   "source": "ESPN"
-  },
-  {
-   "date": "2026-12-04T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Aaron McKenna vs. Jevgenijs Aleksejevs",
-   "where": "Riyadh, Saudi Arabia",
-   "channels": [
-    "Paramount+"
-   ],
-   "channels_latam": [],
-   "weight": "mediano",
-   "belts": [
-    "IBF"
-   ],
-   "titleFight": true,
-   "importance": 69,
-   "card": [
-    {
-     "fight": "Aaron McKenna vs. Jevgenijs Aleksejevs",
-     "title": true,
-     "rounds": 12,
-     "weight": "mediano"
-    },
-    {
-     "fight": "Jack Massey vs. Andrew Tabiti",
-     "title": false,
-     "rounds": 10,
-     "weight": "crucero"
-    },
-    {
-     "fight": "Zak Chelli vs. Jesse Hart",
-     "title": false,
-     "rounds": 10,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Ryan Rozicki vs. Gaetan NTambwe",
-     "title": false,
-     "rounds": 10,
-     "weight": "crucero"
-    },
-    {
-     "fight": "Raheem Animashaun vs. Jake Jon Cleary",
-     "title": false,
-     "rounds": 6,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Vladyslav Sirenko vs. Charles Martin",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Artjom Kasparian vs. Suray Mahmutovic",
-     "title": false,
-     "rounds": 8,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Jamar Talley vs. John Franck Mendy",
-     "title": false,
-     "rounds": 8,
-     "weight": "crucero"
-    },
-    {
-     "fight": "Nayif Almowalad vs. Bharany Velmurugan",
-     "title": false,
-     "rounds": 4,
-     "weight": "wélter"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-12-05T00:00:00-04:00",
    "timeValid": false,
