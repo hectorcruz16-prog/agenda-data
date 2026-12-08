@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T23:50:15+00:00",
+ "updated": "2026-12-08T21:56:58+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 18,
    "http": 200,
-   "bytes": 8897,
+   "bytes": 9855,
    "schedule": true,
    "cards": 18,
-   "at": "2026-12-07T23:50:15+00:00"
+   "at": "2026-12-08T21:56:58+00:00"
   }
  },
  "fights": [
@@ -441,7 +441,7 @@
    "weight": "crucero",
    "belts": [],
    "titleFight": false,
-   "importance": 67,
+   "importance": 85,
    "card": [
     {
      "fight": "Jake Paul vs. Cedric Doumbe",
@@ -466,6 +466,66 @@
      "title": false,
      "rounds": 8,
      "weight": "ligero"
+    },
+    {
+     "fight": "Tamm Thibeault vs. Melinda Watpool",
+     "title": true,
+     "rounds": 10,
+     "weight": "femenino mediano"
+    },
+    {
+     "fight": "Skye Nicolson vs. Narymane Benloucif Berche",
+     "title": true,
+     "rounds": 10,
+     "weight": "femenino supergallo"
+    },
+    {
+     "fight": "Mizuki Hiruta vs. Stephanie Silva",
+     "title": true,
+     "rounds": 10,
+     "weight": "femenino supermosca"
+    },
+    {
+     "fight": "Yokasta Valle vs. Brook Sibrian",
+     "title": true,
+     "rounds": 10,
+     "weight": "femenino mínimo"
+    },
+    {
+     "fight": "Avious Griffin vs. Jhan Carlos Ubarnes",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Nelvie Tiafack vs. Seun Salami",
+     "title": false,
+     "rounds": 8,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Luan Medeiros vs. Keshan Jacoby Koaly",
+     "title": false,
+     "rounds": 8,
+     "weight": "ligero"
+    },
+    {
+     "fight": "Pedro Conceicao vs. Noah Villaverde",
+     "title": false,
+     "rounds": 6,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Albina Moldazhanova vs. Helene Connart",
+     "title": false,
+     "rounds": 8,
+     "weight": "femenino superligero"
+    },
+    {
+     "fight": "Anahit Aroyan vs. Sharadene Fortuin",
+     "title": false,
+     "rounds": 10,
+     "weight": "femenino gallo"
     }
    ],
    "source": "ESPN"
