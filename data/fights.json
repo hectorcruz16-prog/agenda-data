@@ -1,17 +1,100 @@
 {
- "updated": "2026-12-10T00:55:06+00:00",
+ "updated": "2026-12-11T03:31:00+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 18,
+   "count": 21,
    "http": 200,
-   "bytes": 9855,
+   "bytes": 11191,
    "schedule": true,
-   "cards": 18,
-   "at": "2026-12-10T00:55:06+00:00"
+   "cards": 21,
+   "at": "2026-12-11T03:31:00+00:00"
   }
  },
  "fights": [
+  {
+   "date": "2026-12-10T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Christopher Diaz-Velez vs. Alan Chaves",
+   "where": "Cardiff, Wales",
+   "channels": [
+    "DAZN"
+   ],
+   "channels_latam": [],
+   "weight": "ligero",
+   "belts": [],
+   "titleFight": false,
+   "importance": 53,
+   "card": [
+    {
+     "fight": "Christopher Diaz-Velez vs. Alan Chaves",
+     "title": false,
+     "rounds": 10,
+     "weight": "ligero"
+    },
+    {
+     "fight": "Angel Barrientes vs. Alex Vallecillo",
+     "title": false,
+     "rounds": 10,
+     "weight": "supergallo"
+    },
+    {
+     "fight": "Kelvin Davis vs. Arnold Gonzalez",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Robeisy Ramirez vs. Jesus Emmanuel Dominguez Acosta",
+     "title": false,
+     "rounds": 10,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Keon Davis vs. Jorge Arturo Ibarra Rodriguez",
+     "title": false,
+     "rounds": 8,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Roberto Raul Rivera Gomez vs. Jeremy Adorno",
+     "title": false,
+     "rounds": 8,
+     "weight": "superpluma"
+    },
+    {
+     "fight": "Quincey Williams vs. Eric Sanchez-Medina",
+     "title": false,
+     "rounds": 8,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Yolber Bandomo vs. Ronny Alvarez",
+     "title": false,
+     "rounds": 8,
+     "weight": "supermediano"
+    },
+    {
+     "fight": "Pedro Veitia vs. Willie Jones",
+     "title": false,
+     "rounds": 6,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Julio Solis vs. Malik Lewis",
+     "title": false,
+     "rounds": 6,
+     "weight": "superpluma"
+    },
+    {
+     "fight": "Brandon Ortiz vs. Martel Washpun",
+     "title": false,
+     "rounds": 4,
+     "weight": "supergallo"
+    }
+   ],
+   "source": "ESPN"
+  },
   {
    "date": "2026-12-10T00:00:00-04:00",
    "timeValid": false,
@@ -752,6 +835,54 @@
      "title": true,
      "rounds": 12,
      "weight": "pesado"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-02-06T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Ryan Garcia vs. Teofimo Lopez",
+   "where": "Las Vegas",
+   "channels": [
+    "DAZN"
+   ],
+   "channels_latam": [],
+   "weight": "wélter",
+   "belts": [
+    "WBC"
+   ],
+   "titleFight": true,
+   "importance": 91,
+   "card": [
+    {
+     "fight": "Ryan Garcia vs. Teofimo Lopez",
+     "title": true,
+     "rounds": 12,
+     "weight": "wélter"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-02-14T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Junto Nakatani vs. Ramon Cardenas",
+   "where": "Tokyo",
+   "channels": [],
+   "channels_latam": [],
+   "weight": "supergallo",
+   "belts": [
+    "WBC"
+   ],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Junto Nakatani vs. Ramon Cardenas",
+     "title": false,
+     "rounds": 12,
+     "weight": "supergallo"
     }
    ],
    "source": "ESPN"
