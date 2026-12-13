@@ -1,171 +1,17 @@
 {
- "updated": "2026-12-12T03:23:56+00:00",
+ "updated": "2026-12-13T02:01:40+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 18,
+   "count": 15,
    "http": 200,
-   "bytes": 10700,
+   "bytes": 7598,
    "schedule": true,
-   "cards": 18,
-   "at": "2026-12-12T03:23:56+00:00"
+   "cards": 15,
+   "at": "2026-12-13T02:01:40+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-12-11T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Tyson Fury vs. Anthony Joshua",
-   "where": "Cardiff, Wales",
-   "channels": [
-    "Netflix"
-   ],
-   "channels_latam": [],
-   "weight": "pesado",
-   "belts": [
-    "WBA"
-   ],
-   "titleFight": true,
-   "importance": 91,
-   "card": [
-    {
-     "fight": "Tyson Fury vs. Anthony Joshua",
-     "title": true,
-     "rounds": 12,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Deontay Wilder vs. Martin Bakole",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Moses Jolly vs. Igor Adiel Macedo",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Da'Mazion Vanhouter vs. Michael Essomba",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Joe Cordina vs. Mauricio Lara",
-     "title": false,
-     "rounds": 10,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Hayato Tsutsumi vs. Victor Pasillas",
-     "title": false,
-     "rounds": 12,
-     "weight": "pluma"
-    },
-    {
-     "fight": "Constantino Nanga vs. Lerrone Richards",
-     "title": false,
-     "rounds": 8,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Reito Tsutsumi vs. Muheeb Fazeldin",
-     "title": false,
-     "rounds": 8,
-     "weight": "superpluma"
-    },
-    {
-     "fight": "Mikie Tallon vs. Sean Bruce",
-     "title": false,
-     "rounds": 6,
-     "weight": "supermosca"
-    },
-    {
-     "fight": "Mohammed Alakel vs. Rogger Rivera",
-     "title": false,
-     "rounds": 6,
-     "weight": "superpluma"
-    },
-    {
-     "fight": "Odel Kamara vs. Patrik Matejcek",
-     "title": false,
-     "rounds": 4,
-     "weight": "superwélter"
-    },
-    {
-     "fight": "Roman Fury vs. Adam Kolarik",
-     "title": false,
-     "rounds": 4,
-     "weight": "pesado"
-    }
-   ],
-   "source": "ESPN"
-  },
-  {
-   "date": "2026-12-12T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Dmitry Bivol vs. Callum Smith",
-   "where": "Yekaterinburg, Russia",
-   "channels": [
-    "DAZN"
-   ],
-   "channels_latam": [],
-   "weight": "semipesado",
-   "belts": [
-    "IBF",
-    "WBA",
-    "WBO"
-   ],
-   "titleFight": true,
-   "importance": 97,
-   "card": [
-    {
-     "fight": "Dmitry Bivol vs. Callum Smith",
-     "title": true,
-     "rounds": 12,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Albert Ramirez vs. Sharabutdin Ataev",
-     "title": false,
-     "rounds": 12,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Vadim Tukov vs. Lucas Bastida",
-     "title": false,
-     "rounds": 10,
-     "weight": "mediano"
-    },
-    {
-     "fight": "Bakhram Murtazaliev vs. Johan Gonzalez",
-     "title": false,
-     "rounds": 10,
-     "weight": "superwélter"
-    },
-    {
-     "fight": "Denis Savitsky vs. Keivan Safari",
-     "title": false,
-     "rounds": 8,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Almaz Orozbekov vs. TBA",
-     "title": false,
-     "rounds": 6,
-     "weight": "mediano"
-    },
-    {
-     "fight": "Ruslan Nikitin vs. Dmitry Gulevsky",
-     "title": false,
-     "rounds": 4,
-     "weight": "ligero"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-12-12T00:00:00-04:00",
    "timeValid": false,
@@ -229,6 +75,69 @@
      "title": false,
      "rounds": 8,
      "weight": "supermediano"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2026-12-12T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Dmitry Bivol vs. Callum Smith",
+   "where": "Yekaterinburg, Russia",
+   "channels": [
+    "DAZN"
+   ],
+   "channels_latam": [],
+   "weight": "semipesado",
+   "belts": [
+    "IBF",
+    "WBA",
+    "WBO"
+   ],
+   "titleFight": true,
+   "importance": 97,
+   "card": [
+    {
+     "fight": "Dmitry Bivol vs. Callum Smith",
+     "title": true,
+     "rounds": 12,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Albert Ramirez vs. Sharabutdin Ataev",
+     "title": false,
+     "rounds": 12,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Vadim Tukov vs. Lucas Bastida",
+     "title": false,
+     "rounds": 10,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Bakhram Murtazaliev vs. Johan Gonzalez",
+     "title": false,
+     "rounds": 10,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Denis Savitsky vs. Keivan Safari",
+     "title": false,
+     "rounds": 8,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Almaz Orozbekov vs. TBA",
+     "title": false,
+     "rounds": 6,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Ruslan Nikitin vs. Dmitry Gulevsky",
+     "title": false,
+     "rounds": 4,
+     "weight": "ligero"
     }
    ],
    "source": "ESPN"
