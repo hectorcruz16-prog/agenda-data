@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17T02:27:27+00:00",
+ "updated": "2026-12-17T16:37:06+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 14,
+   "count": 16,
    "http": 200,
-   "bytes": 6919,
+   "bytes": 8882,
    "schedule": true,
-   "cards": 14,
-   "at": "2026-12-17T02:27:27+00:00"
+   "cards": 16,
+   "at": "2026-12-17T16:37:06+00:00"
   }
  },
  "fights": [
@@ -115,9 +115,39 @@
      "weight": "ligero"
     },
     {
+     "fight": "Reese Lynch vs. Paddy Walsh",
+     "title": false,
+     "rounds": 8,
+     "weight": "superligero"
+    },
+    {
      "fight": "Eoghan Lavin vs. Graham McCormack",
      "title": false,
      "rounds": 8,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Adam Olaniyan vs. Olexandr Streltsov",
+     "title": false,
+     "rounds": 6,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Machlan Arthur vs. Liam Macmillan",
+     "title": false,
+     "rounds": 6,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Teo Alin vs. Rashid Omar",
+     "title": false,
+     "rounds": 6,
+     "weight": "superpluma"
+    },
+    {
+     "fight": "Kyle Smith vs. Connor Goulding",
+     "title": false,
+     "rounds": 4,
      "weight": "mediano"
     }
    ],
@@ -144,10 +174,58 @@
      "weight": "pesado"
     },
     {
-     "fight": "Odel Kamara vs. TBA",
+     "fight": "Theophilous Kpakpo Allotey vs. Charlie Edwards",
+     "title": false,
+     "rounds": 12,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "Samuel Takyi vs. Reece Bellotti",
+     "title": false,
+     "rounds": 10,
+     "weight": "ligero"
+    },
+    {
+     "fight": "Jonathan Tetteh vs. Elvis Ahorgah",
+     "title": false,
+     "rounds": 10,
+     "weight": "supermediano"
+    },
+    {
+     "fight": "Jerry Lartey vs. Rimpassakde Kinda",
+     "title": false,
+     "rounds": 10,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Abu Kamoko vs. Abdul Aziz Quartey",
+     "title": false,
+     "rounds": 10,
+     "weight": "semipesado"
+    },
+    {
+     "fight": "Christ Esabe vs. Daniel Otoo",
+     "title": false,
+     "rounds": 8,
+     "weight": "pluma"
+    },
+    {
+     "fight": "Odel Kamara vs. Ally Mbukwa",
+     "title": false,
+     "rounds": 6,
+     "weight": "superwélter"
+    },
+    {
+     "fight": "Umar Musah vs. Alfred Yartey",
      "title": false,
      "rounds": 4,
-     "weight": "superwélter"
+     "weight": "superligero"
+    },
+    {
+     "fight": "Divine Omojor vs. Ignatius Onyango",
+     "title": false,
+     "rounds": 4,
+     "weight": "crucero"
     }
    ],
    "source": "ESPN"
@@ -180,7 +258,7 @@
      "weight": "femenino superwélter"
     },
     {
-     "fight": "Alistair Overeem vs. Jimi Manuwa",
+     "fight": "Alistair Overeem vs. Errol Zimmerman",
      "title": false,
      "rounds": 6,
      "weight": "pesado"
@@ -456,6 +534,29 @@
    "source": "ESPN"
   },
   {
+   "date": "2027-01-29T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Andy Hiraoka vs. Ricardo Salas",
+   "where": "Las Vegas",
+   "channels": [
+    "Paramount+"
+   ],
+   "channels_latam": [],
+   "weight": "wélter",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Andy Hiraoka vs. Ricardo Salas",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
    "date": "2027-01-30T00:00:00-04:00",
    "timeValid": false,
    "title": "Daniel Dubois vs. Joseph Parker",
@@ -506,6 +607,65 @@
    "source": "ESPN"
   },
   {
+   "date": "2027-02-06T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Moses Itauma vs. Arslanbek Makhmudov",
+   "where": "London",
+   "channels": [
+    "DAZN"
+   ],
+   "channels_latam": [],
+   "weight": "pesado",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Moses Itauma vs. Arslanbek Makhmudov",
+     "title": false,
+     "rounds": 10,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Hamzah Sheeraz vs. Shakiel Thompson",
+     "title": false,
+     "rounds": 12,
+     "weight": "supermediano"
+    },
+    {
+     "fight": "Jono Carroll vs. Royston Barney-Smith",
+     "title": false,
+     "rounds": 12,
+     "weight": "superpluma"
+    },
+    {
+     "fight": "Constantin Ursu vs. Ben Crocker",
+     "title": false,
+     "rounds": 12,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Tony Curtis Jr. vs. Matt McHale",
+     "title": false,
+     "rounds": 12,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "Harvey Smith vs. Quaise Khademi",
+     "title": false,
+     "rounds": 12,
+     "weight": "gallo"
+    },
+    {
+     "fight": "Arbnor Jashari vs. Sonny Hardy",
+     "title": false,
+     "rounds": 8,
+     "weight": "superpluma"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
    "date": "2027-02-14T00:00:00-04:00",
    "timeValid": false,
    "title": "Junto Nakatani vs. Ramon Cardenas",
@@ -517,13 +677,31 @@
     "WBC"
    ],
    "titleFight": false,
-   "importance": 45,
+   "importance": 63,
    "card": [
     {
      "fight": "Junto Nakatani vs. Ramon Cardenas",
      "title": false,
      "rounds": 12,
      "weight": "supergallo"
+    },
+    {
+     "fight": "Andrew Moloney vs. Kyosuke Takami",
+     "title": true,
+     "rounds": 12,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "Anthony Olascuaga vs. Kosuke Tomioka",
+     "title": true,
+     "rounds": 12,
+     "weight": "mosca"
+    },
+    {
+     "fight": "Ryusei Matsumoto vs. Junior Leandro Zarate",
+     "title": true,
+     "rounds": 12,
+     "weight": "mínimo"
     }
    ],
    "source": "ESPN"
