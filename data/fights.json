@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T01:29:36+00:00",
+ "updated": "2026-12-18T16:15:56+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "http": 200,
-   "bytes": 8882,
+   "bytes": 9140,
    "schedule": true,
-   "cards": 16,
-   "at": "2026-12-18T01:29:36+00:00"
+   "cards": 17,
+   "at": "2026-12-18T16:15:56+00:00"
   }
  },
  "fights": [
@@ -577,6 +577,37 @@
      "title": true,
      "rounds": 12,
      "weight": "pesado"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-01-30T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Lindolfo Delgado vs. Arthur Biyarslanov",
+   "where": "Las Vegas",
+   "channels": [
+    "DAZN"
+   ],
+   "channels_latam": [],
+   "weight": "superligero",
+   "belts": [
+    "IBF"
+   ],
+   "titleFight": true,
+   "importance": 69,
+   "card": [
+    {
+     "fight": "Lindolfo Delgado vs. Arthur Biyarslanov",
+     "title": true,
+     "rounds": 12,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Albert Gonzalez vs. Sebastian Hernandez Reyes",
+     "title": false,
+     "rounds": 12,
+     "weight": "pluma"
     }
    ],
    "source": "ESPN"
