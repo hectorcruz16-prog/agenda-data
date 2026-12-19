@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T16:15:56+00:00",
+ "updated": "2026-12-19T01:19:20+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "http": 200,
-   "bytes": 9140,
+   "bytes": 9538,
    "schedule": true,
-   "cards": 17,
-   "at": "2026-12-18T16:15:56+00:00"
+   "cards": 18,
+   "at": "2026-12-19T01:19:20+00:00"
   }
  },
  "fights": [
@@ -788,6 +788,59 @@
      "title": true,
      "rounds": 12,
      "weight": "superwélter"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-02-27T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Martin Bakole vs. TBA",
+   "where": "London",
+   "channels": [
+    "Paramount+"
+   ],
+   "channels_latam": [],
+   "weight": "pesado",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Martin Bakole vs. TBA",
+     "title": false,
+     "rounds": 10,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Johnny Fisher vs. TBA",
+     "title": false,
+     "rounds": 10,
+     "weight": "pesado"
+    },
+    {
+     "fight": "Lucas Roehrig vs. TBA",
+     "title": false,
+     "rounds": 8,
+     "weight": "crucero"
+    },
+    {
+     "fight": "Kayla Allen vs. TBA",
+     "title": false,
+     "rounds": 6,
+     "weight": "femenino superligero"
+    },
+    {
+     "fight": "Vinnie Kemp vs. TBA",
+     "title": false,
+     "rounds": 4,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Fred Pullen vs. TBA",
+     "title": false,
+     "rounds": 4,
+     "weight": "ligero"
     }
    ],
    "source": "ESPN"
