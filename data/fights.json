@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T00:59:24+00:00",
+ "updated": "2026-12-20T15:41:41+00:00",
  "sources": {
   "espn": {
    "ok": true,
    "count": 17,
    "http": 200,
-   "bytes": 9043,
+   "bytes": 8063,
    "schedule": true,
    "cards": 17,
-   "at": "2026-12-20T00:59:24+00:00"
+   "at": "2026-12-20T15:41:41+00:00"
   }
  },
  "fights": [
@@ -370,6 +370,27 @@
      "title": false,
      "rounds": 8,
      "weight": "crucero"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-01-02T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Floyd Mayweather vs. Matty Floyd",
+   "where": "Bangkok, Thailand",
+   "channels": [],
+   "channels_latam": [],
+   "weight": "",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Floyd Mayweather vs. Matty Floyd",
+     "title": false,
+     "rounds": 8,
+     "weight": ""
     }
    ],
    "source": "ESPN"
