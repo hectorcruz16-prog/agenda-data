@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T01:17:28+00:00",
+ "updated": "2026-12-21T19:49:27+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "http": 200,
-   "bytes": 7293,
+   "bytes": 7659,
    "schedule": true,
-   "cards": 16,
-   "at": "2026-12-21T01:17:28+00:00"
+   "cards": 17,
+   "at": "2026-12-21T19:49:27+00:00"
   }
  },
  "fights": [
@@ -432,6 +432,18 @@
      "title": false,
      "rounds": 10,
      "weight": "wélter"
+    },
+    {
+     "fight": "Cain Sandoval vs. Vlad Panin",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Edgar Berlanga vs. Connor Coyle",
+     "title": false,
+     "rounds": 10,
+     "weight": "supermediano"
     }
    ],
    "source": "ESPN"
@@ -721,6 +733,31 @@
      "title": false,
      "rounds": 4,
      "weight": "ligero"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-03-09T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Naoya Inoue vs. Bruce \"Shu Shu\" Carrington",
+   "where": "Tokyo",
+   "channels": [
+    "Netflix"
+   ],
+   "channels_latam": [],
+   "weight": "pluma",
+   "belts": [
+    "WBC"
+   ],
+   "titleFight": true,
+   "importance": 91,
+   "card": [
+    {
+     "fight": "Naoya Inoue vs. Bruce \"Shu Shu\" Carrington",
+     "title": true,
+     "rounds": 12,
+     "weight": "pluma"
     }
    ],
    "source": "ESPN"
