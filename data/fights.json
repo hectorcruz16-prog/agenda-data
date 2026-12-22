@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:49:27+00:00",
+ "updated": "2026-12-22T03:20:32+00:00",
  "sources": {
   "espn": {
    "ok": true,
@@ -8,87 +8,10 @@
    "bytes": 7659,
    "schedule": true,
    "cards": 17,
-   "at": "2026-12-21T19:49:27+00:00"
+   "at": "2026-12-22T03:20:32+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-12-20T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Jarrell Miller vs. Tony Yoka",
-   "where": "Accra, Ghana",
-   "channels": [
-    "DAZN"
-   ],
-   "channels_latam": [],
-   "weight": "pesado",
-   "belts": [],
-   "titleFight": false,
-   "importance": 45,
-   "card": [
-    {
-     "fight": "Jarrell Miller vs. Tony Yoka",
-     "title": false,
-     "rounds": 10,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Theophilous Kpakpo Allotey vs. Charlie Edwards",
-     "title": false,
-     "rounds": 12,
-     "weight": "supermosca"
-    },
-    {
-     "fight": "Samuel Takyi vs. Reece Bellotti",
-     "title": false,
-     "rounds": 10,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Jonathan Tetteh vs. Elvis Ahorgah",
-     "title": false,
-     "rounds": 10,
-     "weight": "supermediano"
-    },
-    {
-     "fight": "Jerry Lartey vs. Rimpassakde Kinda",
-     "title": false,
-     "rounds": 10,
-     "weight": "superligero"
-    },
-    {
-     "fight": "Abu Kamoko vs. Abdul Aziz Quartey",
-     "title": false,
-     "rounds": 10,
-     "weight": "semipesado"
-    },
-    {
-     "fight": "Christ Esabe vs. Daniel Otoo",
-     "title": false,
-     "rounds": 8,
-     "weight": "pluma"
-    },
-    {
-     "fight": "Odel Kamara vs. Ally Mbukwa",
-     "title": false,
-     "rounds": 6,
-     "weight": "superwélter"
-    },
-    {
-     "fight": "Umar Musah vs. Alfred Yartey",
-     "title": false,
-     "rounds": 4,
-     "weight": "superligero"
-    },
-    {
-     "fight": "Divine Omojor vs. Ignatius Onyango",
-     "title": false,
-     "rounds": 4,
-     "weight": "crucero"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-12-24T00:00:00-04:00",
    "timeValid": false,
