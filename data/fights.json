@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T02:23:14+00:00",
+ "updated": "2026-12-23T17:20:26+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 16,
+   "count": 17,
    "http": 200,
-   "bytes": 8082,
+   "bytes": 8185,
    "schedule": true,
-   "cards": 16,
-   "at": "2026-12-23T02:23:14+00:00"
+   "cards": 17,
+   "at": "2026-12-23T17:20:26+00:00"
   }
  },
  "fights": [
@@ -18,14 +18,14 @@
    "title": "Jake Paul vs. Cedric Doumbe",
    "where": "Dubai, United Arab Emirates",
    "channels": [
-    "Prime Video",
-    "DAZN"
+    "Prime Video PPV",
+    "DAZN PPV"
    ],
    "channels_latam": [],
    "weight": "crucero",
    "belts": [],
    "titleFight": false,
-   "importance": 85,
+   "importance": 95,
    "card": [
     {
      "fight": "Jake Paul vs. Cedric Doumbe",
@@ -725,6 +725,29 @@
      "title": false,
      "rounds": 4,
      "weight": "ligero"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-03-06T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Chris Eubank Jr. vs. Kell Brook",
+   "where": "Manchester, England",
+   "channels": [
+    "DAZN PPV"
+   ],
+   "channels_latam": [],
+   "weight": "supermediano",
+   "belts": [],
+   "titleFight": false,
+   "importance": 55,
+   "card": [
+    {
+     "fight": "Chris Eubank Jr. vs. Kell Brook",
+     "title": false,
+     "rounds": 12,
+     "weight": "supermediano"
     }
    ],
    "source": "ESPN"
