@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T17:34:13+00:00",
+ "updated": "2026-12-23T02:23:14+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 17,
+   "count": 16,
    "http": 200,
-   "bytes": 7659,
+   "bytes": 8082,
    "schedule": true,
-   "cards": 17,
-   "at": "2026-12-22T17:34:13+00:00"
+   "cards": 16,
+   "at": "2026-12-23T02:23:14+00:00"
   }
  },
  "fights": [
@@ -152,6 +152,75 @@
      "title": false,
      "rounds": 8,
      "weight": "crucero"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2026-12-31T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Daiya Kira vs. Jean Carlos Vargas",
+   "where": "Tokyo",
+   "channels": [],
+   "channels_latam": [],
+   "weight": "mosca",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Daiya Kira vs. Jean Carlos Vargas",
+     "title": false,
+     "rounds": 12,
+     "weight": "mosca"
+    },
+    {
+     "fight": "Kazuto Ioka vs. Reymart Gaballo",
+     "title": false,
+     "rounds": 12,
+     "weight": "gallo"
+    },
+    {
+     "fight": "Yuga Ozaki vs. Arvin Magramo",
+     "title": false,
+     "rounds": 10,
+     "weight": "minimosca"
+    },
+    {
+     "fight": "Masataka Taniguchi vs. Erick Rosa",
+     "title": false,
+     "rounds": 10,
+     "weight": "minimosca"
+    },
+    {
+     "fight": "Yukinori Oguni vs. Alex Santisima Jr.",
+     "title": false,
+     "rounds": 8,
+     "weight": "supergallo"
+    },
+    {
+     "fight": "Kenshin Yura vs. Romer Pinili",
+     "title": false,
+     "rounds": 8,
+     "weight": "superligero"
+    },
+    {
+     "fight": "Akane Fujiwara vs. Peeyalux Sanpokang",
+     "title": false,
+     "rounds": 8,
+     "weight": "femenino supergallo"
+    },
+    {
+     "fight": "Kantaro Juri vs. Ryusei Baba",
+     "title": false,
+     "rounds": 8,
+     "weight": "supermosca"
+    },
+    {
+     "fight": "Daigo Higa vs. Yonnaiquer Rondon",
+     "title": false,
+     "rounds": 8,
+     "weight": "supergallo"
     }
    ],
    "source": "ESPN"
