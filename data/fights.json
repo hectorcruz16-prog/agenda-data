@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T17:20:26+00:00",
+ "updated": "2026-12-24T02:39:50+00:00",
  "sources": {
   "espn": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "http": 200,
-   "bytes": 8185,
+   "bytes": 8480,
    "schedule": true,
-   "cards": 17,
-   "at": "2026-12-23T17:20:26+00:00"
+   "cards": 18,
+   "at": "2026-12-24T02:39:50+00:00"
   }
  },
  "fights": [
@@ -35,7 +35,7 @@
     },
     {
      "fight": "Chantelle Cameron vs. Mikaela Mayer",
-     "title": false,
+     "title": true,
      "rounds": 10,
      "weight": "femenino superwélter"
     },
@@ -329,7 +329,7 @@
    "where": "Tokyo",
    "channels": [],
    "channels_latam": [],
-   "weight": "superpluma",
+   "weight": "minimosca",
    "belts": [
     "WBA",
     "WBC",
@@ -342,7 +342,7 @@
      "fight": "Shokichi Iwata vs. Rene Santiago",
      "title": true,
      "rounds": 12,
-     "weight": "superpluma"
+     "weight": "minimosca"
     },
     {
      "fight": "Mikito Nakano vs. Cristobal Lorente",
@@ -492,6 +492,41 @@
      "title": false,
      "rounds": 12,
      "weight": "pluma"
+    }
+   ],
+   "source": "ESPN"
+  },
+  {
+   "date": "2027-02-05T00:00:00-04:00",
+   "timeValid": false,
+   "title": "Richardson Hitchins vs. Julian Rodriguez",
+   "where": "Atlantic City, New Jersey",
+   "channels": [
+    "Paramount+"
+   ],
+   "channels_latam": [],
+   "weight": "wélter",
+   "belts": [],
+   "titleFight": false,
+   "importance": 45,
+   "card": [
+    {
+     "fight": "Richardson Hitchins vs. Julian Rodriguez",
+     "title": false,
+     "rounds": 10,
+     "weight": "wélter"
+    },
+    {
+     "fight": "Jalil Hackett vs. Serhii Bohachuk",
+     "title": false,
+     "rounds": 10,
+     "weight": "mediano"
+    },
+    {
+     "fight": "Andreas Katzourakis vs. Leo Ruiz",
+     "title": false,
+     "rounds": 10,
+     "weight": "mediano"
     }
    ],
    "source": "ESPN"
