@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:14:52+00:00",
+ "updated": "2026-12-26T02:21:28+00:00",
  "sources": {
   "espn": {
    "ok": true,
@@ -8,154 +8,10 @@
    "bytes": 6949,
    "schedule": true,
    "cards": 17,
-   "at": "2026-12-25T17:14:52+00:00"
+   "at": "2026-12-26T02:21:28+00:00"
   }
  },
  "fights": [
-  {
-   "date": "2026-12-24T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Jake Paul vs. Cedric Doumbe",
-   "where": "Dubai, United Arab Emirates",
-   "channels": [
-    "Prime Video PPV",
-    "DAZN PPV"
-   ],
-   "channels_latam": [],
-   "weight": "crucero",
-   "belts": [],
-   "titleFight": false,
-   "importance": 95,
-   "card": [
-    {
-     "fight": "Jake Paul vs. Cedric Doumbe",
-     "title": false,
-     "rounds": 8,
-     "weight": "crucero"
-    },
-    {
-     "fight": "Chantelle Cameron vs. Mikaela Mayer",
-     "title": true,
-     "rounds": 10,
-     "weight": "femenino superwélter"
-    },
-    {
-     "fight": "Alistair Overeem vs. Errol Zimmerman",
-     "title": false,
-     "rounds": 6,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Jahmal Harvey vs. Craig Morgan",
-     "title": false,
-     "rounds": 8,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Tamm Thibeault vs. Melinda Watpool",
-     "title": true,
-     "rounds": 10,
-     "weight": "femenino mediano"
-    },
-    {
-     "fight": "Skye Nicolson vs. Narymane Benloucif Berche",
-     "title": true,
-     "rounds": 10,
-     "weight": "femenino supergallo"
-    },
-    {
-     "fight": "Mizuki Hiruta vs. Stephanie Silva",
-     "title": true,
-     "rounds": 10,
-     "weight": "femenino supermosca"
-    },
-    {
-     "fight": "Yokasta Valle vs. Brook Sibrian",
-     "title": true,
-     "rounds": 10,
-     "weight": "femenino mínimo"
-    },
-    {
-     "fight": "Avious Griffin vs. Jhan Carlos Ubarnes",
-     "title": false,
-     "rounds": 10,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Nelvie Tiafack vs. Seun Salami",
-     "title": false,
-     "rounds": 8,
-     "weight": "pesado"
-    },
-    {
-     "fight": "Luan Medeiros vs. Keshan Jacoby Koaly",
-     "title": false,
-     "rounds": 8,
-     "weight": "ligero"
-    },
-    {
-     "fight": "Pedro Conceicao vs. Noah Villaverde",
-     "title": false,
-     "rounds": 6,
-     "weight": "wélter"
-    },
-    {
-     "fight": "Albina Moldazhanova vs. Helene Connart",
-     "title": false,
-     "rounds": 8,
-     "weight": "femenino superligero"
-    },
-    {
-     "fight": "Anahit Aroyan vs. Sharadene Fortuin",
-     "title": false,
-     "rounds": 10,
-     "weight": "femenino gallo"
-    }
-   ],
-   "source": "ESPN"
-  },
-  {
-   "date": "2026-12-24T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Jake Paul vs. Cédric Doumbé",
-   "where": "Dubai, United Arab Emirates",
-   "channels": [],
-   "channels_latam": [],
-   "weight": "crucero",
-   "belts": [],
-   "titleFight": false,
-   "importance": 67,
-   "card": [
-    {
-     "fight": "Jake Paul vs. Cédric Doumbé",
-     "title": false,
-     "rounds": 8,
-     "weight": "crucero"
-    }
-   ],
-   "source": "ESPN"
-  },
-  {
-   "date": "2026-12-24T00:00:00-04:00",
-   "timeValid": false,
-   "title": "Jake Paul vs. TBA",
-   "where": "Dubai, United Arab Emirates",
-   "channels": [],
-   "channels_latam": [],
-   "weight": "crucero",
-   "belts": [],
-   "titleFight": false,
-   "importance": 67,
-   "card": [
-    {
-     "fight": "Jake Paul vs. TBA",
-     "title": false,
-     "rounds": 8,
-     "weight": "crucero"
-    }
-   ],
-   "source": "ESPN"
-  },
   {
    "date": "2026-12-31T00:00:00-04:00",
    "timeValid": false,
